@@ -6,10 +6,9 @@ Prayas Sur Antu
 # Finding the Two Best Markets to Advertise in an E-learning Product
 
 In this project, I’ll aim to find the two best markets to advertise my
-product in — I’m working for an e-learning company that offers courses
-on programming. Most of my courses are on web and mobile development,
-but I also cover many other domains, like data science, game
-development, etc.
+product in. I’m working for an e-learning company that offers courses on
+programming. Most of my courses are on web and mobile development, but I
+also cover many other domains, like data science, game development, etc.
 
 # Understanding the Data
 
@@ -36,7 +35,7 @@ the direct link
 
 ``` r
 library(readr)
-fcc <- read_csv("C:/Users/USER/Downloads/2017-fCC-New-Coders-Survey-Data.csv")
+fcc <- read_csv("2017-fCC-New-Coders-Survey-Data.csv")
 ```
 
     ## Rows: 18175 Columns: 136
@@ -221,7 +220,7 @@ ggplot(data = df, aes(x = x, y = y, fill = x)) +
 ```
 
     ## Warning in geom_histogram(stat = "identity"): Ignoring unknown parameters:
-    ## `binwidth` and `bins`
+    ## `binwidth`, `bins`, and `pad`
 
     ## Don't know how to automatically pick scale for object of type <table>.
     ## Defaulting to continuous.
@@ -613,7 +612,7 @@ only_4  <-  only_4 %>%
 ```
 
 Looking again at the last box plot above, I can also see an extreme
-outlier for Canada — a person who spends roughly \$5,000 per month. I’ll
+outlier for Canada: a person who spends roughly \$5,000 per month. I’ll
 examine this person in more depth.
 
 ``` r
@@ -638,7 +637,7 @@ canada_outliers
     ## #   CodeEventRailsBridge <dbl>, CodeEventRailsGirls <dbl>,
     ## #   CodeEventStartUpWknd <dbl>, CodeEventWkdBootcamps <dbl>, …
 
-Here, the situation is similar to some of the US respondents — this
+Here, the situation is similar to some of the US respondents. This
 participant had been programming for no more than two months when he
 completed the survey. He seems to have paid a large sum of money in the
 beginning to enroll in a bootcamp, and then he probably didn’t spend

@@ -9,7 +9,7 @@ output:
 
 # Finding the Two Best Markets to Advertise in an E-learning Product
 
-In this project, I'll aim to find the two best markets to advertise my product in — I'm working for an e-learning company that offers courses on programming. Most of my courses are on web and mobile development, but I also cover many other domains, like data science, game development, etc.
+In this project, I'll aim to find the two best markets to advertise my product in. I'm working for an e-learning company that offers courses on programming. Most of my courses are on web and mobile development, but I also cover many other domains, like data science, game development, etc.
 
 # Understanding the Data
 
@@ -21,7 +21,7 @@ The survey data is publicly available in [this GitHub repository](https://github
 
 ```{r}
 library(readr)
-fcc <- read_csv("C:/Users/USER/Downloads/2017-fCC-New-Coders-Survey-Data.csv")
+fcc <- read_csv("2017-fCC-New-Coders-Survey-Data.csv")
 dim(fcc)
 head(fcc, 5)
 ```
@@ -322,7 +322,7 @@ only_4  <-  only_4 %>%
 ```
 
 
-Looking again at the last box plot above, I can also see an extreme outlier for Canada — a person who spends roughly \$5,000 per month. I'll examine this person in more depth.
+Looking again at the last box plot above, I can also see an extreme outlier for Canada: a person who spends roughly \$5,000 per month. I'll examine this person in more depth.
 
 ```{r}
 # Examine the extreme outliers for Canada
@@ -334,7 +334,7 @@ canada_outliers = only_4 %>%
 canada_outliers
 ```
 
-Here, the situation is similar to some of the US respondents — this participant had been programming for no more than two months when he completed the survey. He seems to have paid a large sum of money in the beginning to enroll in a bootcamp, and then he probably didn't spend anything for the next couple of months after the survey. I'll take the same approach here as for the US and remove this outlier.
+Here, the situation is similar to some of the US respondents. This participant had been programming for no more than two months when he completed the survey. He seems to have paid a large sum of money in the beginning to enroll in a bootcamp, and then he probably didn't spend anything for the next couple of months after the survey. I'll take the same approach here as for the US and remove this outlier.
 
 ```{r}
 # Remove the extreme outliers for Canada
